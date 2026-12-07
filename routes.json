@@ -1,0 +1,4 @@
+{
+ "stops":{"GTS Bus Station":[31.415,73.086],"Iqbal Town":[31.437,73.084],"Motorway Interchange":[31.52,73.003],"FAST NUCES CFD":[31.601,73.037]},
+ "lines":[{"id":"12","name":"Route 12","stops":["GTS Bus Station","Motorway Interchange","FAST NUCES CFD"],"minutes":[18,15],"accessible":true},{"id":"7","name":"Route 7","stops":["GTS Bus Station","Iqbal Town","Motorway Interchange","FAST NUCES CFD"],"minutes":[9,14,16],"accessible":false}]
+}
