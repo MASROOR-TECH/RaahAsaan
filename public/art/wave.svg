@@ -1,0 +1,13 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="402" height="160" viewBox="0 0 402 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="frame for wave" clip-path="url(#clip0_0_27)">
+<path id="wave 1" opacity="0.46" d="M0 0H402V63.8733C348.4 99.0687 272.232 69.0874 207.347 45.6238C149.516 24.7672 110.021 5.21414 63.4737 3.91061C32.4421 2.60707 11.2842 6.51768 0 16.946V0Z" fill="#4D3FC7"/>
+<path id="wave 2" opacity="0.3" d="M0 7.44848C64.8395 -16.7051 143.395 23.9169 202 43.6789C162.099 50.2662 137.16 65.6367 109.728 96.3777C79.8025 130.412 54.8642 146.881 22.4444 143.587L0 137V7.44848Z" fill="#5141CD"/>
+<g id="Frame 2">
+</g>
+</g>
+<defs>
+<clipPath id="clip0_0_27">
+<rect width="402" height="160" fill="white"/>
+</clipPath>
+</defs>
+</svg>

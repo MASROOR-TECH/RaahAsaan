@@ -1,0 +1,5 @@
+const CACHE='raah-shell-v2';
+const files=["/auth.js", "/sign-in", "/art/poppins-300.ttf", "/art/poppins-500.ttf", "/art/poppins-600.ttf", "/art/poppins-700.ttf","/", "/index.html", "/style.css", "/app.js", "/art/wave.svg", "/art/intro1.png", "/art/bus.png", "/art/confetti.png", "/art/intro3.png", "/art/poppins.ttf", "/art/hero.png", "/art/pin.svg", "/art/intro2.png", "/art/skyline.png", "/art/road.png", "/vendor/leaflet.css", "/vendor/leaflet.js"];
+self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(files)).then(()=>self.skipWaiting())));
+self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('raah-shell-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
+self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method==='GET'&&u.origin===location.origin&&files.includes(u.pathname))e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request)))});

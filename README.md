@@ -2,6 +2,10 @@
 
 RaahAsaan is an accessible public transport navigation application designed to help commuters find nearby stops, explore transport routes and travel independently. It focuses on elderly commuters, visually impaired riders, students and first-time public transport users.
 
+## Android app and backend
+
+See [RUN.md](RUN.md) for the local server, Android installation, hosting, features and data limitations.
+
 ## Project Information
 
 | Field | Details |
